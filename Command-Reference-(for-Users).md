@@ -2,7 +2,10 @@
 
 * `/next`: Advances your turn in an RP.
 
-Use this command either in the channel where you want to advance your turn or anywhere else if you supply the channel. You can also add an optional message for the next person in the turn order.
+Use this command in the channel where you want to advanced the turn. You can use it in a different channel but you will need to include the name of the channel you're advancing in the command.
+
+You are also able to include an optional message to the next person in the turn order.
+
 
 * `/show`: Show all your pending replies.
 
@@ -12,7 +15,11 @@ If you're unsure which channels you still need to reply in, either look at the t
 ## Hiatus
 * `/hiatus create`: Creates a hiatus for yourself.
 
-With this command you can create a hiatus for yourself. You must supply a reason. An end date on which it automatically expires ('until') is optional. When you have an active hiatus you will receive extra time to reply after the first automated reminder. This command will create a hiatus alert in the hiatus alert channel.
+With this command you can create a hiatus for yourself. You will need to provide a reason, but an end date is optional. 
+
+An active hiatus means you will get extra time to reply after your first reminder. 
+
+Hiatus alerts can be viewed under the hiatus alert channel.
 
 
 * `/hiatus edit`: Edit an existing hiatus.
