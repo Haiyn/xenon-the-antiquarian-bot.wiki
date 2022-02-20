@@ -1,20 +1,12 @@
 ## Sessions
-* `/start`: Starts an RP in a given channel.
-
-You must supply the channel. The channel must be configured as a valid RP channel. You must supply at least one user/character combo. You can supply up to ten user/character combos for the turn order. 
-
-Each RP session started with this command will receive a turn order post in the turn orders channel. Automated reminders start after the first person has posted a message and uses the `/next` command
-
 
 * `/next`: Advances your turn in an RP.
 
 Use this command either in the channel where you want to advance your turn or anywhere else if you supply the channel. You can also add an optional message for the next person in the turn order.
 
+* `/show`: Show all your pending replies.
 
-* `/finish`: Finishes an ongoing RP session.
-
-Use this command to finish an RP session. You must supply the channel for which session you want to finish it. Finishing a session will stop all automated reminders, remove any timestamps and the turn order post. It will also post a divider message in the rp channel.
-
+If you're unsure which channels you still need to reply in, either look at the turn orders channel or use this command.
 
 
 ## Hiatus
@@ -31,5 +23,12 @@ If you want to you extend, shorten or add a date to your active hiatus, you can 
 * `/hiatus end`: Manually end your hiatus.
 
 If you want to end your hiatus, use this command. You will receive a "welcome back" message that informs you if you have any open replies in RPs. If the reply is overdue, it will be marked as such in the welcome back message.
+
+
+## Question of the Day
+
+* `/qotd`: Submit a QOTD.
+
+If you have an idea for a question of the day about OCs, submit it with this command. They will be automatically posted in order of submission.
 
 
